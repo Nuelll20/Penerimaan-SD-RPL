@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  
+  --color-primary: #2563EB; /* blue-600 */
+  --color-primary-dark: #1D4ED8; /* blue-700 */
+  --color-primary-light: #EFF6FF; /* blue-50 */
+  --color-accent: #FACC15; /* yellow-400 */
+  --color-accent-dark: #EAB308; /* yellow-500 */
+  --color-accent-light: #FEFCE8; /* yellow-50 */
+  
+  --color-background-soft: #F0F9FF; /* sky-50 */
+  --border-soft: #E0F2FE; /* sky-100 */
+}
+
+@layer base {
+  body {
+    @apply font-sans text-slate-800 bg-background-soft;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold;
+  }
+}
+
+.shadow-soft {
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+}
+
+.shadow-blue-glow {
+  box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.1), 0 4px 6px -4px rgba(37, 99, 235, 0.1);
+}
